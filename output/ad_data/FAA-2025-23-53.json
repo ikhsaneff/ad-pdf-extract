@@ -1,0 +1,144 @@
+{
+  "ad": {
+    "ad_id": "FAA-2025-23-53",
+    "issuing_authority": "FAA",
+    "effective_date": "2025-12-01",
+    "title": "Nacelles/Pylons - Suspension of Flight Operations",
+    "applicable_models": [
+      {
+        "model": "MD-11",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "MD-11F",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "MD-10-10F",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "MD-10-30F",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "DC-10-10",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "DC-10-10F",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "DC-10-15",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "DC-10-30",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "DC-10-30F",
+        "variants": [
+          "KC-10A",
+          "KDC-10"
+        ],
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "DC-10-40",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      },
+      {
+        "model": "DC-10-40F",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": []
+      }
+    ],
+    "model_set": [
+      "MD-11",
+      "MD-11F",
+      "MD-10-10F",
+      "MD-10-30F",
+      "DC-10-10",
+      "DC-10-10F",
+      "DC-10-15",
+      "DC-10-30",
+      "DC-10-30F",
+      "KC-10A",
+      "KDC-10",
+      "DC-10-40",
+      "DC-10-40F"
+    ]
+  },
+  "metadata": {
+    "extraction_method": "LLM extraction using GPT 4o mini with Pydantic validation",
+    "ad_id": "FAA-2025-23-53",
+    "total_models": 11,
+    "timestamp": "20251210_025506"
+  }
+}

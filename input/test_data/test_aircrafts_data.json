@@ -1,0 +1,88 @@
+{
+  "test_aircraft": [
+    {
+      "model": "MD-11F",
+      "variant": null,
+      "msn": 48400,
+      "modifications": []
+    },
+    {
+      "model": "MD-11",
+      "variant": null,
+      "msn": 48123,
+      "modifications": []
+    },
+    {
+      "model": "DC-10-30F",
+      "variant": null,
+      "msn": 47890,
+      "modifications": []
+    },
+    {
+      "model": "DC-10-30F",
+      "variant": "KC-10A",
+      "msn": 47890,
+      "modifications": []
+    },
+    {
+      "model": "DC-10-30F",
+      "variant": "KDC-10",
+      "msn": 47890,
+      "modifications": []
+    },
+    {
+      "model": "Boeing 737-800",
+      "variant": null,
+      "msn": 30123,
+      "modifications": []
+    },
+    {
+      "model": "A320-214",
+      "variant": null,
+      "msn": 5234,
+      "modifications": []
+    },
+    {
+      "model": "A320-232",
+      "variant": null,
+      "msn": 6789,
+      "modifications": ["mod 24591 (production)"]
+    },
+    {
+      "model": "A320-214",
+      "variant": null,
+      "msn": 7456,
+      "modifications": ["SB A320-57-1089 Rev 04"]
+    },
+    {
+      "model": "A321-111",
+      "variant": null,
+      "msn": 8123,
+      "modifications": []
+    },
+    {
+      "model": "A321-112",
+      "variant": null,
+      "msn": 364,
+      "modifications": ["mod 24977 (production)"]
+    },
+    {
+      "model": "A319-100",
+      "variant": null,
+      "msn": 9234,
+      "modifications": []
+    },
+    {
+      "model": "MD-10-10F",
+      "variant": null,
+      "msn": 46234,
+      "modifications": []
+    },
+    {
+      "model": "MD-10-30F",
+      "variant": null,
+      "msn": 46234,
+      "modifications": []
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "ad": {
+    "ad_id": "EASA-2025-0254R1",
+    "issuing_authority": "EASA",
+    "effective_date": "2025-12-08",
+    "title": "Wing \u2013 Main Landing Gear Retraction Actuator Fitting \u2013 Inspection",
+    "applicable_models": [
+      {
+        "model": "A320-211",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A320-212",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A320-214",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A320-215",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A320-216",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A320-231",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A320-232",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A320-233",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24591",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          },
+          {
+            "modification_id": "SB A320-57-1089",
+            "revision": "Rev 04",
+            "applied_in": "service",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A321-111",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24977",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A321-112",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24977",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          }
+        ]
+      },
+      {
+        "model": "A321-131",
+        "variants": null,
+        "msn_constraint": {
+          "specific_msns": null,
+          "msn_ranges": null,
+          "all_msns": true
+        },
+        "modification_constraints": [
+          {
+            "modification_id": "mod 24977",
+            "revision": null,
+            "applied_in": "production",
+            "excludes": true
+          }
+        ]
+      }
+    ],
+    "model_set": [
+      "A320-211",
+      "A320-212",
+      "A320-214",
+      "A320-215",
+      "A320-216",
+      "A320-231",
+      "A320-232",
+      "A320-233",
+      "A321-111",
+      "A321-112",
+      "A321-131"
+    ]
+  },
+  "metadata": {
+    "extraction_method": "LLM extraction using GPT 4o mini with Pydantic validation",
+    "ad_id": "EASA-2025-0254R1",
+    "total_models": 11,
+    "timestamp": "20251210_025506"
+  }
+}

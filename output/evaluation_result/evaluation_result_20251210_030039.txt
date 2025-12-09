@@ -1,0 +1,252 @@
+Aircraft Airworthiness Directive Applicability Evaluation Report
+Generated: 2025-12-10 03:00:39
+
+Test Aircraft Source: C:\Users\muham\Documents\GitHub\task-ad-pdf-extract\input\test_data\test_aircrafts_data.json
+AD Rules Source: C:\Users\muham\Documents\GitHub\task-ad-pdf-extract\output\ad_data
+Number of Test Aircraft: 14
+Number of AD Rules: 2
+
+AD Rules Evaluated:
+- EASA-2025-0254R1: Wing � Main Landing Gear Retraction Actuator Fitting � Inspection
+- FAA-2025-23-53: Nacelles/Pylons - Suspension of Flight Operations
+
+
+==============================================================================================================================
+Aircraft Airworthiness Directive Applicability Evaluation Results
+==============================================================================================================================
+Aircraft                            | Modifications                            | EASA-2025-0254R1     | FAA-2025-23-53       | 
+------------------------------------------------------------------------------------------------------------------------------
+MD-11F (MSN: 48400)                 | None                                     | NO                   | YES                  | 
+MD-11 (MSN: 48123)                  | None                                     | NO                   | YES                  | 
+DC-10-30F (MSN: 47890)              | None                                     | NO                   | NO                   | 
+DC-10-30F (KC-10A) (MSN: 47890)     | None                                     | NO                   | YES                  | 
+DC-10-30F (KDC-10) (MSN: 47890)     | None                                     | NO                   | YES                  | 
+Boeing 737-800 (MSN: 30123)         | None                                     | NO                   | NO                   | 
+A320-214 (MSN: 5234)                | None                                     | YES                  | NO                   | 
+A320-232 (MSN: 6789)                | mod 24591 (production)                   | NO                   | NO                   | 
+A320-214 (MSN: 7456)                | SB A320-57-1089 Rev 04                   | NO                   | NO                   | 
+A321-111 (MSN: 8123)                | None                                     | YES                  | NO                   | 
+A321-112 (MSN: 364)                 | mod 24977 (production)                   | NO                   | NO                   | 
+A319-100 (MSN: 9234)                | None                                     | NO                   | NO                   | 
+MD-10-10F (MSN: 46234)              | None                                     | NO                   | YES                  | 
+MD-10-30F (MSN: 46234)              | None                                     | NO                   | YES                  | 
+==============================================================================================================================
+
+
+
+==============================================================================================================================
+Detailed Evaluation Results
+==============================================================================================================================
+
+Aircraft: MD-11F (MSN: 48400)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model MD-11F not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: MD-11F (MSN: 48400)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: YES
+Reason: Model MD-11F with MSN 48400 is affected by this AD
+Matched Model: MD-11F
+--------------------------------------------------------------------------------
+
+Aircraft: MD-11 (MSN: 48123)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model MD-11 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: MD-11 (MSN: 48123)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: YES
+Reason: Model MD-11 with MSN 48123 is affected by this AD
+Matched Model: MD-11
+--------------------------------------------------------------------------------
+
+Aircraft: DC-10-30F (MSN: 47890)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model DC-10-30F not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: DC-10-30F (MSN: 47890)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model DC-10-30F not covered - only variants [KC-10A, KDC-10] are applicable
+Matched Model: DC-10-30F
+--------------------------------------------------------------------------------
+
+Aircraft: DC-10-30F (KC-10A) (MSN: 47890)
+Variant: KC-10A
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model DC-10-30F not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: DC-10-30F (KC-10A) (MSN: 47890)
+Variant: KC-10A
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: YES
+Reason: Model DC-10-30F (KC-10A) with MSN 47890 is affected by this AD
+Matched Model: DC-10-30F
+--------------------------------------------------------------------------------
+
+Aircraft: DC-10-30F (KDC-10) (MSN: 47890)
+Variant: KDC-10
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model DC-10-30F not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: DC-10-30F (KDC-10) (MSN: 47890)
+Variant: KDC-10
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: YES
+Reason: Model DC-10-30F (KDC-10) with MSN 47890 is affected by this AD
+Matched Model: DC-10-30F
+--------------------------------------------------------------------------------
+
+Aircraft: Boeing 737-800 (MSN: 30123)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model Boeing 737-800 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: Boeing 737-800 (MSN: 30123)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model Boeing 737-800 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: A320-214 (MSN: 5234)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: YES
+Reason: Model A320-214 with MSN 5234 is affected by this AD
+Matched Model: A320-214
+--------------------------------------------------------------------------------
+
+Aircraft: A320-214 (MSN: 5234)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model A320-214 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: A320-232 (MSN: 6789)
+Modifications: mod 24591 (production)
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Excluded by mod 24591 applied in production
+Matched Model: A320-232
+--------------------------------------------------------------------------------
+
+Aircraft: A320-232 (MSN: 6789)
+Modifications: mod 24591 (production)
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model A320-232 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: A320-214 (MSN: 7456)
+Modifications: SB A320-57-1089 Rev 04
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Excluded by SB A320-57-1089 Rev 04 applied in service
+Matched Model: A320-214
+--------------------------------------------------------------------------------
+
+Aircraft: A320-214 (MSN: 7456)
+Modifications: SB A320-57-1089 Rev 04
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model A320-214 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: A321-111 (MSN: 8123)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: YES
+Reason: Model A321-111 with MSN 8123 is affected by this AD
+Matched Model: A321-111
+--------------------------------------------------------------------------------
+
+Aircraft: A321-111 (MSN: 8123)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model A321-111 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: A321-112 (MSN: 364)
+Modifications: mod 24977 (production)
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Excluded by mod 24977 applied in production
+Matched Model: A321-112
+--------------------------------------------------------------------------------
+
+Aircraft: A321-112 (MSN: 364)
+Modifications: mod 24977 (production)
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model A321-112 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: A319-100 (MSN: 9234)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model A319-100 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: A319-100 (MSN: 9234)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: NO
+Reason: Model A319-100 not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: MD-10-10F (MSN: 46234)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model MD-10-10F not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: MD-10-10F (MSN: 46234)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: YES
+Reason: Model MD-10-10F with MSN 46234 is affected by this AD
+Matched Model: MD-10-10F
+--------------------------------------------------------------------------------
+
+Aircraft: MD-10-30F (MSN: 46234)
+Modifications: None
+AD: EASA-2025-0254R1
+Applicable: NO
+Reason: Model MD-10-30F not covered by this AD
+--------------------------------------------------------------------------------
+
+Aircraft: MD-10-30F (MSN: 46234)
+Modifications: None
+AD: FAA-2025-23-53
+Applicable: YES
+Reason: Model MD-10-30F with MSN 46234 is affected by this AD
+Matched Model: MD-10-30F
+--------------------------------------------------------------------------------
+
